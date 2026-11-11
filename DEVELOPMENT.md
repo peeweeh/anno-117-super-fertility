@@ -15,8 +15,16 @@ Complete technical documentation for modders and contributors who want to unders
 
 ## Quick Reference
 
+### Release Checklist (maintainers)
+1) Bump `Version` in modinfo.json; update README badge + Latest Release summary.
+2) Ensure README stats match `data/base/config/export/assets.xml` (module limit 72 for listed GUIDs).
+3) Update changelog in CHANGELOG.md; keep README to short highlights + link.
+4) Refresh mod.io block (summary/stats/changelog snippet, File to Upload `super-fertility-v<version>.zip`).
+5) Package: `zip -r super-fertility-v<version>.zip modinfo.json data/ README.md LICENSE -x "*.git*" "*.github*" "*.vscode*" "*plans/*" "*references/*" "*scripts/*" "*.zip"`.
+6) git status -> commit "Release <version>" -> tag `v<version>` -> push and push tags.
+
 ### Current Changes
-- **Module Limit**: 72 modules per farm (only change this mod makes)
+- **Module Limit**: 72 for most supported targets; 100 for Aegyptus Reed Gatherer GUID 151997
 
 ### File Structure
 ```
@@ -45,7 +53,9 @@ super-fertility/
 ### Quick Command
 When ready to package for mod.io upload, run:
 ```bash
-cd /path/to/super-fertility && zip -r super-fertility-v$(jq -r '.Version' modinfo.json).zip modinfo.json data/ README.md LICENSE -x "*.git*" "*.vscode*" "*plans/*" "*references/*" "*.txt" "*.md" "farms/*"
+cd /path/to/super-fertility && zip -r super-fertility-v$(jq -r '.Version' modinfo.json).zip \
+  modinfo.json data/ README.md LICENSE \
+  -x "*.git*" "*.github*" "*.vscode*" "*plans/*" "*references/*" "*scripts/*" "*.txt" "*.md" "farms/*" "*.zip"
 ```
 
 ### Versioning Structure

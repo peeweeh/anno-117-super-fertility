@@ -1,7 +1,7 @@
 {
   "Anno": 8,
   "ModID": "super-fertility-mod",
-  "Version": "1.0.2",
+  "Version": "1.4.0",
   "Difficulty": "unchanged",
   "GameSetup": {
     "RequiresNewGame": false,
@@ -11,7 +11,7 @@
     "English": "Super Fertility"
   },
   "Description": {
-    "English": "Quality of life mod that increases farm module limits to 72 for all farm types, allowing better layouts and organization. Lucky number 7+2=9!"
+    "English": "Quality of life mod that raises supported farm and field module limits to 72, with the Aegyptus Reed Gatherer raised to 100."
   },
   "Category": {
     "English": "Gameplay"
