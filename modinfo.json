@@ -1,7 +1,7 @@
 {
   "Anno": 8,
   "ModID": "super-fertility-mod",
-  "Version": "1.4.0",
+  "Version": "1.5.0",
   "Difficulty": "unchanged",
   "GameSetup": {
     "RequiresNewGame": false,
@@ -11,7 +11,7 @@
     "English": "Super Fertility"
   },
   "Description": {
-    "English": "Quality of life mod that raises supported farm and field module limits to 72, with the Aegyptus Reed Gatherer raised to 100."
+    "English": "Gives 28 supported farm and field assets one shared module limit of 64. Only module limits change."
   },
   "Category": {
     "English": "Gameplay"

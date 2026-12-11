@@ -2,6 +2,11 @@
 
 All notable changes to this project are documented here. This project follows Semantic Versioning.
 
+## [1.5.0] - 2026-12-11
+- One shared module limit of 64 for all 28 supported farm and field assets (was 72, and 100 for the Aegyptus Reed Gatherer)
+- Fixed Roman Hemp (GUID 31750): its limit was never applied because the asset has no ModuleLimits node; the node is now added under ModuleOwner
+- Documented the game's asset names and vanilla limits (60-180 on most targets, so 64 lowers the cap on the largest farms)
+
 ## [1.4.0] - 2026-11-10
 - Added Aegyptus Wheat Farm GUIDs 152143 and 155407 at 72 modules
 - Corrected GUID documentation for Latium Wheat Farm variants 2693 and 5972
