@@ -1,62 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModOps>
-  <!-- Existing module targets; GUID names are retained from the v1.0.2 farm inventory pending full game-data reconciliation. -->
-  <!-- Barley Farm, Albion variant: GUID 2799. -->
-  <ModOp GUID="2799" Type="merge" Path="/Values/ModuleOwner/ModuleLimits/Main"><Limit>72</Limit></ModOp>
-  <!-- Wheat Farm, Latium: GUID 2698. -->
-  <ModOp GUID="2698" Type="merge" Path="/Values/ModuleOwner/ModuleLimits/Main"><Limit>72</Limit></ModOp>
-  <!-- Wheat Farm, Latium: GUID 2693. -->
-  <ModOp GUID="2693" Type="merge" Path="/Values/ModuleOwner/ModuleLimits/Main"><Limit>72</Limit></ModOp>
-  <!-- Olive Grower, Latium: GUID 2699. -->
-  <ModOp GUID="2699" Type="merge" Path="/Values/ModuleOwner/ModuleLimits/Main"><Limit>72</Limit></ModOp>
-  <!-- Wheat Farm, Latium alternate variant: GUID 5972. -->
-  <ModOp GUID="5972" Type="merge" Path="/Values/ModuleOwner/ModuleLimits/Main"><Limit>72</Limit></ModOp>
-  <!-- Existing farm target; GUID 2669. -->
-  <ModOp GUID="2669" Type="merge" Path="/Values/ModuleOwner/ModuleLimits/Main"><Limit>72</Limit></ModOp>
-  <!-- Existing farm target; GUID 5971. -->
-  <ModOp GUID="5971" Type="merge" Path="/Values/ModuleOwner/ModuleLimits/Main"><Limit>72</Limit></ModOp>
-  <!-- Existing farm target; GUID 31762. -->
-  <ModOp GUID="31762" Type="merge" Path="/Values/ModuleOwner/ModuleLimits/Main"><Limit>72</Limit></ModOp>
-  <!-- Oat Farm, Latium: GUID 2200. -->
-  <ModOp GUID="2200" Type="merge" Path="/Values/ModuleOwner/ModuleLimits/Main"><Limit>72</Limit></ModOp>
-  <!-- Existing farm target; GUID 2800. -->
-  <ModOp GUID="2800" Type="merge" Path="/Values/ModuleOwner/ModuleLimits/Main"><Limit>72</Limit></ModOp>
-  <!-- Existing plantation target; GUID 23723. -->
-  <ModOp GUID="23723" Type="merge" Path="/Values/ModuleOwner/ModuleLimits/Main"><Limit>72</Limit></ModOp>
-  <!-- Existing farm target; GUID 2694. -->
-  <ModOp GUID="2694" Type="merge" Path="/Values/ModuleOwner/ModuleLimits/Main"><Limit>72</Limit></ModOp>
-  <!-- Reed Gatherer, Albion variant: GUID 5849. -->
-  <ModOp GUID="5849" Type="merge" Path="/Values/ModuleOwner/ModuleLimits/Main"><Limit>72</Limit></ModOp>
-  <!-- Hemp Farm variant: GUID 31750. -->
-  <ModOp GUID="31750" Type="merge" Path="/Values/ModuleOwner/ModuleLimits/Main"><Limit>72</Limit></ModOp>
+  <!-- One shared limit for every supported farm and field; GUID names are listed in README.md. -->
+  <ModOp Type="merge" GUID="2200,2669,2693,2694,2698,2699,2799,2800,5849,5971,5972,23723,31762,151993,151994,151997,152107,152143,152144,152145,152151,152153,155404,155406,155407,155408,155409" Path="/Values/ModuleOwner/ModuleLimits/Main"><Limit>64</Limit></ModOp>
 
-  <!-- Aegyptus field crops, including their indexed floodplain variants. -->
-  <!-- Wheat Farm, Aegyptus: GUID 152143. -->
-  <ModOp GUID="152143" Type="merge" Path="/Values/ModuleOwner/ModuleLimits/Main"><Limit>72</Limit></ModOp>
-  <!-- Wheat Farm floodplain variant, Aegyptus: GUID 155407. -->
-  <ModOp GUID="155407" Type="merge" Path="/Values/ModuleOwner/ModuleLimits/Main"><Limit>72</Limit></ModOp>
-  <!-- Hemp Farm, Aegyptus variant: GUID 152144. -->
-  <ModOp GUID="152144" Type="merge" Path="/Values/ModuleOwner/ModuleLimits/Main"><Limit>72</Limit></ModOp>
-  <!-- Hemp Farm floodplain variant: GUID 155408. -->
-  <ModOp GUID="155408" Type="merge" Path="/Values/ModuleOwner/ModuleLimits/Main"><Limit>72</Limit></ModOp>
-  <!-- Barley Farm, Aegyptus: GUID 151993. -->
-  <ModOp GUID="151993" Type="merge" Path="/Values/ModuleOwner/ModuleLimits/Main"><Limit>72</Limit></ModOp>
-  <!-- Barley Farm floodplain variant, Aegyptus: GUID 155404. -->
-  <ModOp GUID="155404" Type="merge" Path="/Values/ModuleOwner/ModuleLimits/Main"><Limit>72</Limit></ModOp>
-  <!-- Oat Farm, Aegyptus: GUID 152151. -->
-  <ModOp GUID="152151" Type="merge" Path="/Values/ModuleOwner/ModuleLimits/Main"><Limit>72</Limit></ModOp>
-  <!-- Oat Farm floodplain variant, Aegyptus: GUID 155409. -->
-  <ModOp GUID="155409" Type="merge" Path="/Values/ModuleOwner/ModuleLimits/Main"><Limit>72</Limit></ModOp>
-  <!-- Sesame Farm, Aegyptus: GUID 151994. -->
-  <ModOp GUID="151994" Type="merge" Path="/Values/ModuleOwner/ModuleLimits/Main"><Limit>72</Limit></ModOp>
-  <!-- Sesame Farm floodplain variant, Aegyptus: GUID 155406. -->
-  <ModOp GUID="155406" Type="merge" Path="/Values/ModuleOwner/ModuleLimits/Main"><Limit>72</Limit></ModOp>
-  <!-- Olive Grower, Aegyptus: GUID 152153. -->
-  <ModOp GUID="152153" Type="merge" Path="/Values/ModuleOwner/ModuleLimits/Main"><Limit>72</Limit></ModOp>
-  <!-- Pomegranate Farm, Aegyptus: GUID 152145. -->
-  <ModOp GUID="152145" Type="merge" Path="/Values/ModuleOwner/ModuleLimits/Main"><Limit>72</Limit></ModOp>
-  <!-- Blue Lotus Plantation, Aegyptus: GUID 152107. -->
-  <ModOp GUID="152107" Type="merge" Path="/Values/ModuleOwner/ModuleLimits/Main"><Limit>72</Limit></ModOp>
-  <!-- Reed Gatherer, Aegyptus variant: GUID 151997; 100 marsh-field slots. -->
-  <ModOp GUID="151997" Type="merge" Path="/Values/ModuleOwner/ModuleLimits/Main"><Limit>100</Limit></ModOp>
+  <!-- Roman Hemp has no ModuleLimits node and inherits 60 from its template, so the node is added under ModuleOwner. -->
+  <ModOp Type="merge" GUID="31750" Path="/Values/ModuleOwner"><ModuleLimits><Main><Limit>64</Limit></Main></ModuleLimits></ModOp>
 </ModOps>
