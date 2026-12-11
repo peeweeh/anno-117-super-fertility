@@ -203,46 +203,7 @@ When uploading to mod.io, use these details:
 
 **Summary:** One shared module limit of 64 for 28 supported farms and fields across Latium, Albion, and Aegyptus
 
-**Description:**
-```html
-<p style="text-align: center;"><a href="https://ko-fi.com/mrfixit027"><img src="https://storage.ko-fi.com/cdn/brandasset/kofi_button_red.png" alt="Ko-fi" width="200" /></a></p>
-<p style="text-align: center;">⚠️ Found a bug? Report it on <a href="https://github.com/peeweeh/anno-117-super-fertility/issues">GitHub Issues</a> ⚠️</p>
-
-<hr />
-
-<p>Gives 28 supported farm and field assets one shared module limit of 64.</p>
-
-<h3>🌾 WHAT YOU GET</h3>
-
-<ul>
-<li><strong>Module limit 64</strong> - the same cap on every supported farm and field</li>
-<li><strong>28 Farm/Field Assets</strong> - Latium, Albion, and Aegyptus fields, floodplain variants, Reed Gatherers, and Blue Lotus</li>
-<li><strong>Only module limits</strong> - production and costs are unchanged</li>
-</ul>
-
-<p><strong>Heads-up:</strong> vanilla limits are 60-180 on most of these farms, so 64 lowers the cap on the largest ones (for example Wheat 140, Lavender 180). Roman Hemp (60), the Riverbank Hemp and Oat variants (60), and Blue Lotus (5) go up. The full list is on GitHub.</p>
-
-<h3>🎯 AFFECTED FARMS</h3>
-
-<ul>
-<li>Barley, Wheat, Oat, Hemp, and Sesame fields, including Aegyptus floodplain variants</li>
-<li>Lavender, Flax, Dye Plant, and Grape fields</li>
-<li>Olive Growers, Pomegranate Farms, and Blue Lotus</li>
-<li>Reed Gatherers in Albion and Aegyptus</li>
-</ul>
-
-<h3>✨ WHY THIS MOD ROCKS</h3>
-
-<ul>
-<li>Predictable layouts - every supported farm uses the same cap</li>
-<li>Save Compatible - Drop it in anytime</li>
-<li>Mod Compatible - Clean ModOps, no conflicts</li>
-<li>Not a cheat - only changes module limits</li>
-</ul>
-
-<p>Just enable the mod and plan your farm layouts 🌾</p>
-
-```
+**Description:** paste the contents of [modio.html](modio.html)
 
 **Tags:** farms, modules, quality-of-life, layout, organization, agriculture
 

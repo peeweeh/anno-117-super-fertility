@@ -19,7 +19,7 @@ Complete technical documentation for modders and contributors who want to unders
 1) Bump `Version` in modinfo.json; update README badge + Latest Release summary.
 2) Ensure README stats match `data/base/config/export/assets.xml` (module limit 64 for listed GUIDs).
 3) Update changelog in CHANGELOG.md; keep README to short highlights + link.
-4) Refresh mod.io block (summary/stats/changelog snippet, File to Upload `super-fertility-v<version>.zip`).
+4) Refresh mod.io block (summary/stats/changelog snippet, File to Upload `super-fertility-v<version>.zip`); the description HTML lives in `modio.html`.
 5) Package: `zip -r super-fertility-v<version>.zip modinfo.json data/ README.md LICENSE -x "*.git*" "*.github*" "*.vscode*" "*plans/*" "*references/*" "*scripts/*" "*.zip"`.
 6) git status -> commit "Release <version>" -> tag `v<version>` -> push and push tags.
 

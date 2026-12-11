@@ -7,7 +7,7 @@
 1) Bump version in modinfo.json; update README badge + Latest Release summary.
 2) Sync docs to assets.xml reality: stats/limits match actual ModOps.
 3) Update changelog in CHANGELOG.md; keep README to brief highlights with link.
-4) Refresh mod.io section (summary, stats, changelog snippet, File to Upload name `super-fertility-v<version>.zip`).
+4) Refresh mod.io section (summary, stats, changelog snippet, File to Upload name `super-fertility-v<version>.zip`); the description HTML lives in `modio.html`.
 5) Package: zip modinfo.json data/ README.md LICENSE; exclude .git/ .github/ .vscode/ plans/ references/ scripts/ old zips.
 6) git status → commit "Release <version>" → tag v<version> → push + push tags.
 
