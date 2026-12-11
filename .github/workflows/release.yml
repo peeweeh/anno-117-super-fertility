@@ -43,13 +43,12 @@ jobs:
             ### Installation
             1. Download `super-fertility-v${{ steps.get_version.outputs.VERSION }}.zip`
             2. Extract to Anno 117 mods folder: `Documents/Anno 117 Pax Romana/mods/`
-            3. Launch game and enjoy overpowered farms!
+            3. Launch the game and build your farms
             
             ### What's Included
-            - 72 module limit for all farm types (7+2=9!)
-            - 14 farm types across all regions
-            - Better organization and layout flexibility
-            - Quality of life improvement
+            - Module limit of 64 on 28 farm and field assets
+            - Latium, Albion, and Aegyptus targets
+            - Only module limits change; production and costs stay vanilla
             
             See [README.md](https://github.com/${{ github.repository }}/blob/main/README.md) for full details.
           generate_release_notes: true

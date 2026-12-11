@@ -30,13 +30,7 @@ Each farm modification requires:
 
 ### Farm GUID Management
 
-Common farm asset pools:
-- **100001** - Barley Fields
-- **100002** - Wheat Fields
-- **100003** - Lavender Fields
-- **100004** - Plantations (general)
-
-Individual farm GUIDs can be found by examining game files or using modding tools.
+The 28 supported GUIDs with their game asset names are listed in the [README](README.md#-what-gets-changed). Other farm GUIDs can be found by examining game files or using modding tools.
 
 ### Commit Messages
 

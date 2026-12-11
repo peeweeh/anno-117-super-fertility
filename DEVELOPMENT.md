@@ -17,14 +17,14 @@ Complete technical documentation for modders and contributors who want to unders
 
 ### Release Checklist (maintainers)
 1) Bump `Version` in modinfo.json; update README badge + Latest Release summary.
-2) Ensure README stats match `data/base/config/export/assets.xml` (module limit 72 for listed GUIDs).
+2) Ensure README stats match `data/base/config/export/assets.xml` (module limit 64 for listed GUIDs).
 3) Update changelog in CHANGELOG.md; keep README to short highlights + link.
 4) Refresh mod.io block (summary/stats/changelog snippet, File to Upload `super-fertility-v<version>.zip`).
 5) Package: `zip -r super-fertility-v<version>.zip modinfo.json data/ README.md LICENSE -x "*.git*" "*.github*" "*.vscode*" "*plans/*" "*references/*" "*scripts/*" "*.zip"`.
 6) git status -> commit "Release <version>" -> tag `v<version>` -> push and push tags.
 
 ### Current Changes
-- **Module Limit**: 72 for most supported targets; 100 for Aegyptus Reed Gatherer GUID 151997
+- **Module Limit**: 64 for all 28 supported targets; Roman Hemp 31750 has no `ModuleLimits` node, so it has its own ModOp under `ModuleOwner`
 
 ### File Structure
 ```
@@ -98,7 +98,7 @@ This mod uses `Type="merge"` ModOps to cleanly modify farm module limits without
 
 ```xml
 <ModOp GUID="2799" Type="merge" Path="/Values/ModuleOwner/ModuleLimits/Main">
-  <Limit>72</Limit>
+  <Limit>64</Limit>
 </ModOp>
 ```
 
@@ -118,24 +118,7 @@ This mod uses `Type="merge"` ModOps to cleanly modify farm module limits without
 
 ### Affected Farm GUIDs
 
-This mod targets 14 individual farm buildings by GUID:
-
-| GUID | Farm Type | Region |
-|------|-----------|--------|
-| **2799** | Barley Field | Latium |
-| **2698** | Wheat Field | Latium |
-| **2693** | Lavender Field | Latium |
-| **2699** | Flax Plantation | Latium |
-| **5972** | Olive Plantation | Latium |
-| **2669** | Grape Plantation | Latium |
-| **5971** | Date Plantation | Albion |
-| **31762** | Farm | Albion |
-| **31750** | Farm | Albion |
-| **2200** | Farm | Arabia |
-| **2800** | Farm | General |
-| **23723** | Plantation | General |
-| **2694** | Additional Farm | Various |
-| **5849** | Additional Farm | Various |
+This mod targets 28 farm and field assets; see the table in [README.md](README.md#-what-gets-changed) for GUIDs, game asset names and vanilla limits.
 
 ## Creating New Farm Buffs
 
@@ -154,7 +137,7 @@ Template for modifying module limits:
 
 ```xml
 <ModOp GUID="YOUR_FARM_GUID" Type="merge" Path="/Values/ModuleOwner/ModuleLimits/Main">
-  <Limit>72</Limit>
+  <Limit>64</Limit>
 </ModOp>
 ```
 
@@ -177,7 +160,7 @@ Update README.md with:
 ```xml
 <!-- Module Limits -->
 <ModOp GUID="FARM_GUID" Type="merge" Path="/Values/ModuleOwner/ModuleLimits/Main">
-  <Limit>72</Limit>                                      <!-- Max modules -->
+  <Limit>64</Limit>                                      <!-- Max modules -->
 </ModOp>
 ```
 
@@ -187,9 +170,9 @@ Update README.md with:
 
 ```xml
 <ModOps>
-  <!-- Another Farm: 72 module limit -->
+  <!-- Another Farm: 64 module limit -->
   <ModOp GUID="12345" Type="merge" Path="/Values/ModuleOwner/ModuleLimits/Main">
-    <Limit>72</Limit>
+    <Limit>64</Limit>
   </ModOp>
 </ModOps>
 ```
