@@ -21,3 +21,7 @@
 
 ## Workflow Check
 - Before finishing: versions aligned, docs synced, mod.io text updated, package command ready, git clean or changes intentional.
+
+## Multi-root Scope
+
+- If a request could target more than one mod project in the shared workspace, ask which project is in scope before editing; do not assume sibling repos are included.
