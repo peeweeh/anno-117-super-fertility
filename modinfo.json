@@ -1,7 +1,7 @@
 {
   "Anno": 8,
   "ModID": "super-fertility-mod",
-  "Version": "1.5.0",
+  "Version": "1.6.0",
   "Difficulty": "unchanged",
   "GameSetup": {
     "RequiresNewGame": false,
@@ -11,7 +11,7 @@
     "English": "Super Fertility"
   },
   "Description": {
-    "English": "Gives 28 supported farm and field assets one shared module limit of 64. Only module limits change."
+    "English": "Gives all 33 crop fields and reed gatherers one shared module limit of 64. Animal pastures and Blue Lotus stay vanilla. Only module limits change."
   },
   "Category": {
     "English": "Gameplay"

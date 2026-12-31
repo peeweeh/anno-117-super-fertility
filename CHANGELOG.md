@@ -2,6 +2,11 @@
 
 All notable changes to this project are documented here. This project follows Semantic Versioning.
 
+## [1.6.0] - 2026-12-28
+- Blue Lotus (GUID 152107) is back to its vanilla limit of 5: it is a pasture with large plots, so 64 (96 with the Ceres +50% blessing) was far too big
+- Added the six crop fields that were missing: Sandarac (8579), Albion Herbs (31764), Aegyptus Flax (152142, riverbank 155405), Grapes (152141) and Lavender (152152)
+- Every crop field and reed gatherer in the game, 33 in total, now has the limit of 64; animal pastures stay vanilla
+
 ## [1.5.0] - 2026-12-11
 - One shared module limit of 64 for all 28 supported farm and field assets (was 72, and 100 for the Aegyptus Reed Gatherer)
 - Fixed Roman Hemp (GUID 31750): its limit was never applied because the asset has no ModuleLimits node; the node is now added under ModuleOwner

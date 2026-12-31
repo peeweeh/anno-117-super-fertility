@@ -30,7 +30,7 @@ Each farm modification requires:
 
 ### Farm GUID Management
 
-The 28 supported GUIDs with their game asset names are listed in the [README](README.md#-what-gets-changed). Other farm GUIDs can be found by examining game files or using modding tools.
+The 33 supported GUIDs with their game asset names are listed in the [README](README.md#-what-gets-changed). Other farm GUIDs can be found by examining game files or using modding tools.
 
 ### Commit Messages
 

@@ -24,7 +24,7 @@ Complete technical documentation for modders and contributors who want to unders
 6) git status -> commit "Release <version>" -> tag `v<version>` -> push and push tags.
 
 ### Current Changes
-- **Module Limit**: 64 for all 28 supported targets; Roman Hemp 31750 has no `ModuleLimits` node, so it has its own ModOp under `ModuleOwner`
+- **Module Limit**: 64 for all 33 crop targets; Roman Hemp 31750 and Albion Herbs 31764 have no `ModuleLimits` node, so they have their own ModOp under `ModuleOwner`
 
 ### File Structure
 ```
@@ -118,7 +118,7 @@ This mod uses `Type="merge"` ModOps to cleanly modify farm module limits without
 
 ### Affected Farm GUIDs
 
-This mod targets 28 farm and field assets; see the table in [README.md](README.md#-what-gets-changed) for GUIDs, game asset names and vanilla limits.
+This mod targets 33 farm and field assets; see the table in [README.md](README.md#-what-gets-changed) for GUIDs, game asset names and vanilla limits.
 
 ## Creating New Farm Buffs
 

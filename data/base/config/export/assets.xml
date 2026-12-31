@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModOps>
-  <!-- One shared limit for every supported farm and field; GUID names are listed in README.md. -->
-  <ModOp Type="merge" GUID="2200,2669,2693,2694,2698,2699,2799,2800,5849,5971,5972,23723,31762,151993,151994,151997,152107,152143,152144,152145,152151,152153,155404,155406,155407,155408,155409" Path="/Values/ModuleOwner/ModuleLimits/Main"><Limit>64</Limit></ModOp>
+  <!-- One shared limit for every crop field; GUID names are listed in README.md. Pastures, including Blue Lotus (152107), use 3-5 large plots and are left out on purpose. -->
+  <ModOp Type="merge" GUID="2200,2669,2693,2694,2698,2699,2799,2800,5849,5971,5972,8579,23723,31762,151993,151994,151997,152141,152142,152143,152144,152145,152151,152152,152153,155404,155405,155406,155407,155408,155409" Path="/Values/ModuleOwner/ModuleLimits/Main"><Limit>64</Limit></ModOp>
 
-  <!-- Roman Hemp has no ModuleLimits node and inherits 60 from its template, so the node is added under ModuleOwner. -->
-  <ModOp Type="merge" GUID="31750" Path="/Values/ModuleOwner"><ModuleLimits><Main><Limit>64</Limit></Main></ModuleLimits></ModOp>
+  <!-- Roman Hemp and Albion Herbs have no ModuleLimits node and inherit 60 from their template, so the node is added under ModuleOwner. -->
+  <ModOp Type="merge" GUID="31750,31764" Path="/Values/ModuleOwner"><ModuleLimits><Main><Limit>64</Limit></Main></ModuleLimits></ModOp>
 </ModOps>

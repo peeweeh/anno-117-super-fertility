@@ -1,11 +1,11 @@
 # Super Fertility - Anno 117: Pax Romana
 
 [![Anno 117](https://img.shields.io/badge/Anno%20117-Pax%20Romana-red)](https://www.anno-union.com/games/anno-117-pax-romana/)
-[![Version](https://img.shields.io/badge/version-1.5.0-blue)](https://github.com/peeweeh/anno-117-super-fertility/releases)
+[![Version](https://img.shields.io/badge/version-1.6.0-blue)](https://github.com/peeweeh/anno-117-super-fertility/releases)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Me-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/mrfixit027)
 
-Simple mod for Anno 117: Pax Romana that gives 28 supported farm and field assets one shared module limit of 64.
+Simple mod for Anno 117: Pax Romana that gives all 33 crop fields and reed gatherers one shared module limit of 64.
 
 ## 📋 Table of Contents
 - [Features](#-features)
@@ -18,8 +18,8 @@ Simple mod for Anno 117: Pax Romana that gives 28 supported farm and field asset
 
 ## ✨ Features
 
-- **One Module Limit** - All 28 supported farm and field assets share a limit of 64
-- **28 Farm/Field Assets** - Latium, Albion, and Aegyptus fields, floodplain variants, Reed Gatherers, and Blue Lotus
+- **One Module Limit** - All 33 crop fields and reed gatherers share a limit of 64
+- **33 Farm/Field Assets** - Latium, Albion, and Aegyptus fields, floodplain variants, and Reed Gatherers
 - **Save Compatible** - Works with existing saves
 - **Mod Compatible** - Clean ModOps, no conflicts
 - **Lightweight** - Only modifies module limits, nothing else
@@ -42,7 +42,9 @@ cd anno-117-super-fertility
 
 ## 🌾 What Gets Changed
 
-All 28 supported farm and field assets get a module limit of 64. Names and vanilla limits are read from the game data. Most vanilla limits are 60-180, so 64 lowers the cap on the largest farms; Roman Hemp (60), the Riverbank Hemp and Oat variants (60), and Blue Lotus (5) go up.
+All 33 crop fields and reed gatherers get a module limit of 64. Names and vanilla limits are read from the game data. Most vanilla limits are 60-180, so 64 lowers the cap on the largest farms; Roman Hemp, Albion Herbs, and the Riverbank Hemp and Oat variants (all 60) go up.
+
+Animal pastures and Blue Lotus are not changed. They use 3-5 large plots, so 64 would be far too big. The Ceres blessing adds 50% on top, which takes 64 to 96.
 
 | GUID | Game asset | Vanilla limit | Mod limit |
 | --- | --- | --- | --- |
@@ -57,19 +59,24 @@ All 28 supported farm and field assets get a module limit of 64. Names and vanil
 | 5849 | Marsh Celtic Reed | 140 | 64 |
 | 5971 | Field Roman Celtic Flax | 120 | 64 |
 | 5972 | Field Roman Celtic Wheat | 140 | 64 |
+| 8579 | Field Roman Sandarac Wood | 120 | 64 |
 | 23723 | Field Roman Celtic Grapes | 100 | 64 |
 | 31750 | Field Roman Hemp | 60 (template) | 64 |
 | 31762 | Field Roman Celtic Hemp | 80 | 64 |
+| 31764 | Field Roman Celtic Herbs | 60 (template) | 64 |
 | 151993 | Field Egyptian Barley | 120 | 64 |
 | 151994 | Field Egyptian Sesame | 100 | 64 |
 | 151997 | Riverbank Egyptian Reed | 100 | 64 |
-| 152107 | Pasture Egyptian Blue Lotus | 5 | 64 |
+| 152141 | Field Greco Roman Grapes | 100 | 64 |
+| 152142 | Field Egyptian Flax | 120 | 64 |
 | 152143 | Field Greco Roman Wheat | 140 | 64 |
 | 152144 | Field Greco Roman Hemp | 80 | 64 |
 | 152145 | Field Greco Roman Pomegranate | 160 | 64 |
 | 152151 | Field Greco Roman Oats | 80 | 64 |
+| 152152 | Field Greco Roman Lavender | 180 | 64 |
 | 152153 | Field Greco Roman Olives | 160 | 64 |
 | 155404 | Riverbank Egyptian Barley | 80 | 64 |
+| 155405 | Riverbank Egyptian Flax | 80 | 64 |
 | 155406 | Riverbank Egyptian Sesame | 70 | 64 |
 | 155407 | Riverbank Greco Roman Wheat | 100 | 64 |
 | 155408 | Riverbank Greco Roman Hemp | 60 | 64 |
@@ -104,9 +111,9 @@ The mod uses ModOps in `assets.xml` to modify farm properties:
 </ModOp>
 ```
 
-### Roman Hemp
+### Roman Hemp and Albion Herbs
 
-Roman Hemp (GUID 31750) has no `ModuleLimits` node of its own and inherits 60 from its template, so a second ModOp adds the node under `ModuleOwner`.
+Roman Hemp (GUID 31750) and Albion Herbs (GUID 31764) have no `ModuleLimits` node of their own and inherit 60 from their template, so a second ModOp adds the node under `ModuleOwner`.
 
 ### Why Merge Operations?
 
@@ -174,7 +181,7 @@ Before releasing:
 5. Upload to mod.io and GitHub
 
 ## 📝 Changelog
-- Latest: **1.5.0 (2026-12-11)** – One shared module limit of 64 for all 28 targets; fixed Roman Hemp (31750) so its limit is applied.
+- Latest: **1.6.0 (2026-12-28)** – Blue Lotus back to 5 plots; six missing crop fields added.
 - Full history: see [CHANGELOG.md](CHANGELOG.md).
 
 ## 📜 License
@@ -201,7 +208,7 @@ When uploading to mod.io, use these details:
 
 **Name:** Super Fertility
 
-**Summary:** One shared module limit of 64 for 28 supported farms and fields across Latium, Albion, and Aegyptus
+**Summary:** One shared module limit of 64 for all 33 crop fields and reed gatherers across Latium, Albion, and Aegyptus
 
 **Description:** paste the contents of [modio.html](modio.html)
 
@@ -209,12 +216,17 @@ When uploading to mod.io, use these details:
 
 **Maturity Rating:** Everyone
 
-**File to Upload:** `super-fertility-v1.5.0.zip` (from GitHub Releases)
+**File to Upload:** `super-fertility-v1.6.0.zip` (from GitHub Releases)
 
-**Gallery Images:** Upload the banner and `img/modio-sales-1.5.0.jpg` TL;DR card.
+**Gallery Images:** Upload the banner and `img/modio-sales-1.6.0.jpg` TL;DR card.
 
 **Changelog:**
 ```
+## [1.6.0] - 2026-12-28
+- Blue Lotus (GUID 152107) is back to its vanilla limit of 5: it is a pasture with large plots, so 64 (96 with the Ceres +50% blessing) was far too big
+- Added the six crop fields that were missing: Sandarac (8579), Albion Herbs (31764), Aegyptus Flax (152142, riverbank 155405), Grapes (152141) and Lavender (152152)
+- Every crop field and reed gatherer in the game, 33 in total, now has the limit of 64; animal pastures stay vanilla
+
 ## [1.5.0] - 2026-12-11
 - One shared module limit of 64 for all 28 supported farm and field assets (was 72, and 100 for the Aegyptus Reed Gatherer)
 - Fixed Roman Hemp (GUID 31750), whose limit was never applied
@@ -250,6 +262,15 @@ When uploading to mod.io, use these details:
 - Increases module limit to 72 for all farm types (7+2=9!)
 - Affects 14 different farm buildings across Latium and Albion
 ```
+
+## mod.io upload
+
+- **Name:** Super Fertility
+- **Summary:** One number to rule them all: all 33 crop fields and reed gatherers get a module limit of 64. No favourites, no drama, pastures left alone.
+- **Release notes:** Blue Lotus has been talked down from its 96-plot ocean back to 5. Six forgotten crops found behind the sofa and given their 64.
+- **Description:** contents of [modio.html](modio.html)
+- **Tags:** gameplay, farming, quality-of-life
+- **Gallery:** [img/modio-sales-1.6.0.jpg](img/modio-sales-1.6.0.jpg)
 
 ---
 
