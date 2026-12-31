@@ -118,7 +118,7 @@ This mod uses `Type="merge"` ModOps to cleanly modify farm module limits without
 
 ### Affected Farm GUIDs
 
-This mod targets 33 farm and field assets; see the table in [README.md](README.md#-what-gets-changed) for GUIDs, game asset names and vanilla limits.
+This mod targets 33 farm and field assets; [assets.xml](data/base/config/export/assets.xml) is the list of GUIDs.
 
 ## Creating New Farm Buffs
 
