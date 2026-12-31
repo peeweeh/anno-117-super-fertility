@@ -11,9 +11,29 @@
     "English": "Super Fertility"
   },
   "Description": {
-    "English": "Gives all 33 crop fields and reed gatherers one shared module limit of 64. Animal pastures and Blue Lotus stay vanilla. Only module limits change."
+    "English": "Gives all 33 crop fields and reed gatherers one shared module limit of 64. Animal pastures and Blue Lotus stay vanilla.     Only module limits change.",
+        "German": "Alle 33 Felder und Schilfsammler erhalten dasselbe Modullimit von 64. Viehweiden und Blaue Lotusblüten bleiben unverändert. Nur die Modullimits ändern sich.",
+        "French": "Les 33 champs et récolteurs de roseaux ont tous la même limite de 64 modules. Les pâturages et le lotus bleu restent inchangés. Seules les limites de modules changent.",
+        "Spanish": "Los 33 campos de cultivo y recolectores de juncos comparten un límite de 64 módulos. Los pastos y el loto azul no cambian. Solo cambian los límites de módulos.",
+        "Italian": "Tutti i 33 campi e raccoglitori di canne hanno lo stesso limite di 64 moduli. Pascoli e loto blu restano invariati. Cambiano solo i limiti dei moduli.",
+        "Polish": "Wszystkie 33 pola uprawne i zbieracze trzciny mają ten sam limit 64 modułów. Pastwiska i błękitny lotos bez zmian. Zmieniają się tylko limity modułów.",
+        "Russian": "Все 33 поля и сборщики тростника получают единый лимит в 64 модуля. Пастбища и голубой лотос без изменений. Меняются только лимиты модулей.",
+        "Japanese": "33種類すべての畑と葦の採集所のモジュール上限を64に統一。牧草地と青い睡蓮は変更なし。変わるのはモジュール上限だけ。",
+        "Korean": "33종의 모든 밭과 갈대 채집장의 모듈 한도를 64로 통일합니다. 목초지와 푸른 연꽃은 그대로이며, 모듈 한도만 바뀝니다.",
+        "Chinese": "全部33种农田和芦苇采集场的模块上限统一为64。牧场和蓝莲花保持原样，只改变模块上限。",
+        "Taiwanese": "全部33種農田和蘆葦採集場的模組上限統一為64。牧場和藍蓮花保持原樣，只改變模組上限。"
   },
   "Category": {
-    "English": "Gameplay"
+        "English": "Gameplay",
+        "German": "Spielmechanik",
+        "French": "Gameplay",
+        "Spanish": "Jugabilidad",
+        "Italian": "Gameplay",
+        "Polish": "Rozgrywka",
+        "Russian": "Геймплей",
+        "Japanese": "ゲームプレイ",
+        "Korean": "게임플레이",
+        "Chinese": "玩法",
+        "Taiwanese": "玩法"
   }
 }
